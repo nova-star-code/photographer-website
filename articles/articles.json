@@ -1,0 +1,31 @@
+{
+  "articles": [
+    {
+      "slug": "tokyo-five-days",
+      "title": "Tokyo, Five Days",
+      "lede": "Notes from a city that doesn't sleep when you do.",
+      "category": "Travel",
+      "date": "2026-05-24",
+      "readTime": "6 min read",
+      "cover": "https://picsum.photos/seed/tokyo-cover/800/450"
+    },
+    {
+      "slug": "film-vs-digital",
+      "title": "Why I Still Shoot Film",
+      "lede": "After ten years of digital, I came back. Here's what changed.",
+      "category": "Gear",
+      "date": "2026-04-12",
+      "readTime": "4 min read",
+      "cover": "https://picsum.photos/seed/film-cover/800/450"
+    },
+    {
+      "slug": "why-i-shoot-grain",
+      "title": "On Grain, and Other Imperfections",
+      "lede": "Why the noise people try to remove is sometimes the photograph itself.",
+      "category": "Craft",
+      "date": "2026-03-02",
+      "readTime": "5 min read",
+      "cover": "https://picsum.photos/seed/grain-cover/800/450"
+    }
+  ]
+}
